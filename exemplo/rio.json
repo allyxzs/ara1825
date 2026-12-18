@@ -1,0 +1,34 @@
+{
+  "skill_level": 2,
+  "base_speed_kmh": 4.0,
+  "segments": [
+    {
+      "name": "Ponte Velha",
+      "distance_km": 6,
+      "flow_m3s": 22,
+      "class_level": 1,
+      "portages": 0
+    },
+    {
+      "name": "Correderas do Moinho",
+      "distance_km": 4.5,
+      "flow_m3s": 38,
+      "class_level": 2,
+      "portages": 1
+    },
+    {
+      "name": "Cânion Estreito",
+      "distance_km": 3,
+      "flow_m3s": 85,
+      "class_level": 4,
+      "portages": 2
+    },
+    {
+      "name": "Remanso Final",
+      "distance_km": 5,
+      "flow_m3s": 30,
+      "class_level": 1,
+      "portages": 0
+    }
+  ]
+}
